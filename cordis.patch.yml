@@ -1,0 +1,4 @@
+- insert:
+    - id: material-space
+      name: 'dsh-material-space'
+      config: {}
